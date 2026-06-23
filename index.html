@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="proaudiosuite — The ultimate Swiss Army Knife desktop application for live sound engineers, system technicians, acoustic consultants, and studio professionals.">
+    <title>proaudiosuite — Swiss Army Knife for Audio Engineers</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <a href="#" class="logo">
+                <div class="logo-dot"></div>
+                <span data-translate="nav-title">proaudiosuite</span>
+            </a>
+            
+            <!-- Language switch button (LaunchShots style) -->
+            <button class="lang-switcher-btn" id="langBtn">Türkçe 🇹🇷</button>
+        </div>
+    </header>
+
+    <!-- Hero Area -->
+    <section class="hero">
+        <div class="container">
+            
+            <!-- Top Terminal Console Window Mockup -->
+            <div class="term">
+                <div class="term-bar">
+                    <div class="td td-r"></div>
+                    <div class="td td-y"></div>
+                    <div class="td td-g"></div>
+                </div>
+                <div class="term-body">
+                    <div class="prompt" data-translate="term-cmd-init">$ proaudiosuite init</div>
+                    <div class="out" data-translate="term-out-init">→ 8 measurements · 5 system-utils · 2 managers · beta v1.0.0-beta</div>
+                    <div class="prompt">$ <span class="cursor"></span></div>
+                </div>
+            </div>
+
+            <!-- Title & Subtitle -->
+            <h1 class="hero-title" data-translate="hero-title">
+                Elevate Your Sound.<br>Master Your Environment.
+            </h1>
+            
+            <p class="hero-subtitle" data-translate="hero-subtitle">
+                Pro Audio Suite is a comprehensive, all-in-one desktop application designed specifically for live sound engineers, system techs, acoustic consultants, and studio professionals. Whether you are tuning a massive line array system or optimizing a home studio, Pro Audio Suite provides all the essential measurement, analysis, and planning tools in one sleek, intuitive interface.
+            </p>
+            
+            <!-- Hero CTA Buttons -->
+            <div class="cta-group">
+                <a href="ProAudioSuite_Setup_v1.0.0.exe" class="btn-g" download>
+                    <svg viewBox="0 0 24 24">
+                        <path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/>
+                    </svg>
+                    <span data-translate="btn-download">download app →</span>
+                </a>
+            </div>
+            
+            <!-- Download requirements and security checks -->
+            <div class="hero-badge-container">
+                <span class="download-meta" data-translate="download-meta">Windows 10 / 11 · v1.0.0-beta · 3.4 MB</span>
+                <span class="download-safety" data-translate="download-safety">🛡️ 100% Safe & Clean · VirusTotal Scanned (0/72 Detections)</span>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Three Column Steps Guide -->
+    <section class="steps-section">
+        <div class="container">
+            <h2 class="steps-title" data-translate="steps-title">
+                No tutorials, no onboarding, no learning curve. Just results.
+            </h2>
+            
+            <div class="steps-grid">
+                <!-- Step 1 -->
+                <div class="step-card">
+                    <div class="step-number">01 /</div>
+                    <h3 data-translate="step1-title">Download Installer</h3>
+                    <p data-translate="step1-desc">Download the lightweight setup for Windows. No signups, no email required.</p>
+                </div>
+                <!-- Step 2 -->
+                <div class="step-card">
+                    <div class="step-number">02 /</div>
+                    <h3 data-translate="step2-title">Run Setup Offline</h3>
+                    <p data-translate="step2-desc">Install the application directly on your device. Zero cloud dependency.</p>
+                </div>
+                <!-- Step 3 -->
+                <div class="step-card">
+                    <div class="step-number">03 /</div>
+                    <h3 data-translate="step3-title">Optimize Sound</h3>
+                    <p data-translate="step3-desc">Launch and instantly start tuning acoustics, checking polarity, or generating signals.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Bento Grid -->
+    <section class="features-section" id="features">
+        <div class="container">
+            
+            <!-- Header section -->
+            <div class="features-title-box">
+                <h2 data-translate="features-title">Everything You Need in One Unified Platform</h2>
+                <p data-translate="features-subtitle">Forget about juggling multiple expensive software licenses. Pro Audio Suite brings together industry-standard audio analysis algorithms with powerful event planning utilities.</p>
+            </div>
+            
+            <div class="bento-grid">
+                
+                <!-- Bento Card 1: Core Measurements (Span 8) -->
+                <div class="bento-card span-8">
+                    <h3 data-translate="bento1-title">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 2v20M17 5v14M22 8v8M7 8v8M2 10v4"/>
+                        </svg>
+                        Core Measurement & Analysis
+                    </h3>
+                    <ul class="feat-list">
+                        <li class="feat-item">
+                            <span class="feat-item-check">✓</span>
+                            <div class="feat-item-content">
+                                <strong data-translate="bento1-f1-title">Spectrum & RTA: </strong>
+                                <span data-translate="bento1-f1-desc">High-resolution Real-Time Analyzer for pinpointing frequencies.</span>
+                            </div>
+                        </li>
+                        <li class="feat-item">
+                            <span class="feat-item-check">✓</span>
+                            <div class="feat-item-content">
+                                <strong data-translate="bento1-f2-title">Spectrogram: </strong>
+                                <span data-translate="bento1-f2-desc">Visualize audio energy over time to identify feedback rings.</span>
+                            </div>
+                        </li>
+                        <li class="feat-item">
+                            <span class="feat-item-check">✓</span>
+                            <div class="feat-item-content">
+                                <strong data-translate="bento1-f3-title">Transfer Function: </strong>
+                                <span data-translate="bento1-f3-desc">Dual-channel measurement for precise system tuning and phase alignment.</span>
+                            </div>
+                        </li>
+                        <li class="feat-item">
+                            <span class="feat-item-check">✓</span>
+                            <div class="feat-item-content">
+                                <strong data-translate="bento1-f4-title">SPL Meter: </strong>
+                                <span data-translate="bento1-f4-desc">Accurate Sound Pressure Level monitoring for safe operations.</span>
+                            </div>
+                        </li>
+                        <li class="feat-item">
+                            <span class="feat-item-check">✓</span>
+                            <div class="feat-item-content">
+                                <strong data-translate="bento1-f5-title">RT60 Reverb Time: </strong>
+                                <span data-translate="bento1-f5-desc">Measure room acoustics and decay times to optimize treatment.</span>
+                            </div>
+                        </li>
+                        <li class="feat-item">
+                            <span class="feat-item-check">✓</span>
+                            <div class="feat-item-content">
+                                <strong data-translate="bento1-f6-title">THD Meter: </strong>
+                                <span data-translate="bento1-f6-desc">Calculate Total Harmonic Distortion to ensure clean signals.</span>
+                            </div>
+                        </li>
+                        <li class="feat-item">
+                            <span class="feat-item-check">✓</span>
+                            <div class="feat-item-content">
+                                <strong data-translate="bento1-f7-title">Oscilloscope: </strong>
+                                <span data-translate="bento1-f7-desc">View raw audio waveforms in real-time to detect clipping.</span>
+                            </div>
+                        </li>
+                        <li class="feat-item">
+                            <span class="feat-item-check">✓</span>
+                            <div class="feat-item-content">
+                                <strong data-translate="bento1-f8-title">Polarity Checker: </strong>
+                                <span data-translate="bento1-f8-desc">Instantly identify out-of-phase speakers or miswired cables.</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Bento Card 2: System Tuning & Utilities (Span 4) -->
+                <div class="bento-card span-4">
+                    <h3 data-translate="bento2-title">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M4 17h16M4 12h16M4 7h16M8 5v4M16 10v4M12 15v4"/>
+                        </svg>
+                        System Tuning & Utilities
+                    </h3>
+                    <ul class="feat-list">
+                        <li class="feat-item">
+                            <span class="feat-item-check">✓</span>
+                            <div class="feat-item-content">
+                                <strong data-translate="bento2-f1-title">Delay Finder & Calculator: </strong>
+                                <span data-translate="bento2-f1-desc">Automatically measure delay times.</span>
+                            </div>
+                        </li>
+                        <li class="feat-item">
+                            <span class="feat-item-check">✓</span>
+                            <div class="feat-item-content">
+                                <strong data-translate="bento2-f2-title">Signal Generator: </strong>
+                                <span data-translate="bento2-f2-desc">Sine waves, pink noise, and sweeps.</span>
+                            </div>
+                        </li>
+                        <li class="feat-item">
+                            <span class="feat-item-check">✓</span>
+                            <div class="feat-item-content">
+                                <strong data-translate="bento2-f3-title">Feedback Detector: </strong>
+                                <span data-translate="bento2-f3-desc">Display feedback frequencies before they ruin a show.</span>
+                            </div>
+                        </li>
+                        <li class="feat-item">
+                            <span class="feat-item-check">✓</span>
+                            <div class="feat-item-content">
+                                <strong data-translate="bento2-f4-title">RF Coordinator: </strong>
+                                <span data-translate="bento2-f4-desc">Manage mic & IEM frequencies.</span>
+                            </div>
+                        </li>
+                        <li class="feat-item">
+                            <span class="feat-item-check">✓</span>
+                            <div class="feat-item-content">
+                                <strong data-translate="bento2-f5-title">EQ Guide: </strong>
+                                <span data-translate="bento2-f5-desc">Reference chart for frequencies.</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Bento Card 3: Stage Management (Span 4) -->
+                <div class="bento-card span-4">
+                    <h3 data-translate="bento3-title">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="3" width="18" height="18" rx="2"/>
+                            <path d="M9 3v18M15 3v18M3 9h18M3 15h18"/>
+                        </svg>
+                        Event & Stage Management
+                    </h3>
+                    <ul class="feat-list">
+                        <li class="feat-item">
+                            <span class="feat-item-check">✓</span>
+                            <div class="feat-item-content">
+                                <strong data-translate="bento3-f1-title">Stage Plotter: </strong>
+                                <span data-translate="bento3-f1-desc">Design and share stage layouts visually.</span>
+                            </div>
+                        </li>
+                        <li class="feat-item">
+                            <span class="feat-item-check">✓</span>
+                            <div class="feat-item-content">
+                                <strong data-translate="bento3-f2-title">Event Planner: </strong>
+                                <span data-translate="bento3-f2-desc">Keep track of input lists, and schedules.</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Bento Card 4: Built for Real World (Span 8) -->
+                <div class="bento-card span-8">
+                    <h3 data-translate="bento4-title">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M12 8v8M8 12h8"/>
+                        </svg>
+                        Designed for the Real World
+                    </h3>
+                    <p data-translate="bento4-desc" style="font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.5rem;">
+                        Pro Audio Suite is built with a dark, high-contrast, and modern GUI that looks great and is easy to read in dark live-sound environments. Furthermore, it supports multi-language capabilities (English & Turkish), seamlessly adapting to your operating system's native language. Built with performance in mind using the industry-leading JUCE framework, it runs flawlessly with minimal CPU usage, ensuring your computer stays fast when you need it most.
+                    </p>
+                    <div class="badges-container">
+                        <div class="badge-item">
+                            <span data-translate="bento4-framework">Built with</span> &nbsp;<strong>JUCE Framework</strong>
+                        </div>
+                        <div class="badge-item">
+                            <span data-translate="bento4-performance">Performance</span>: &nbsp;<strong data-translate="bento4-performance-val">Ultra Low CPU</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bento Card 5: Continuous Evolution (Span 12) -->
+                <div class="bento-card span-12">
+                    <h3 data-translate="bento5-title">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 2v20M17 5v14M22 8v8M7 8v8M2 10v4"/>
+                        </svg>
+                        Continuous Evolution
+                    </h3>
+                    
+                    <!-- Small status terminal window inside the card -->
+                    <div class="term" style="margin-top: 0.5rem; margin-bottom: 1.5rem;">
+                        <div class="term-bar" style="padding: 8px 12px;">
+                            <div class="td td-r" style="width:8px; height:8px;"></div>
+                            <div class="td td-y" style="width:8px; height:8px;"></div>
+                            <div class="td td-g" style="width:8px; height:8px;"></div>
+                        </div>
+                        <div class="term-body" style="padding: 16px; font-size: 0.8rem;">
+                            <div class="prompt" data-translate="term-cmd-status">$ proaudiosuite --status</div>
+                            <div class="out" data-translate="term-out-status" style="margin-bottom: 0;">→ Status: Active Beta (v1.0.0-beta) · Initial release</div>
+                        </div>
+                    </div>
+
+                    <p data-translate="bento5-desc" style="font-size: 0.95rem; margin-bottom: 1.5rem;">
+                        Please note: This is the very first, initial release (v1.0.0-beta) of Pro Audio Suite. This is just the beginning! The application is currently in its beta stage, and there are many major improvements, new features, and performance optimizations planned for upcoming updates. We are constantly working on expanding its capabilities to make it the absolute best tool in your audio engineering arsenal.
+                    </p>
+                    
+                    <h4 data-translate="bento5-cta" style="font-family: var(--mono); color: var(--green); font-size: 1rem; margin-bottom: 1.5rem; font-weight: 700;">
+                        Download Pro Audio Suite today and take absolute control of your sound.
+                    </h4>
+
+                    <div class="cta-group">
+                        <a href="ProAudioSuite_Setup_v1.0.0.exe" class="btn-g" download>
+                            <svg viewBox="0 0 24 24">
+                                <path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/>
+                            </svg>
+                            <span data-translate="btn-download">download app →</span>
+                        </a>
+                    </div>
+                    
+                    <div class="hero-badge-container" style="margin-top: 1rem;">
+                        <span class="download-meta" data-translate="download-meta">Windows 10 / 11 · v1.0.0-beta · 3.4 MB</span>
+                        <span class="download-safety" data-translate="download-safety">🛡️ 100% Safe & Clean · VirusTotal Scanned (0/72 Detections)</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p data-translate="footer-copy">&copy; 2026 proaudiosuite. Built for audio engineers. Stays offline. No signup.</p>
+            <a href="#" data-translate="footer-back">back to top ↑</a>
+        </div>
+    </footer>
+
+    <!-- App Logic Script -->
+    <script src="app.js"></script>
+</body>
+</html>

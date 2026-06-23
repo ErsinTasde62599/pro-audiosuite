@@ -1,0 +1,524 @@
+/* Import typography fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700;800&display=swap');
+
+:root {
+    --mono: 'JetBrains Mono', ui-monospace, monospace;
+    --sans: 'Inter', -apple-system, system-ui, sans-serif;
+    
+    /* Dark Theme (Default) */
+    --bg: #0a0a0a;
+    --bg-card: #111111;
+    --bg-card-2: #161616;
+    
+    --line: #222222;
+    --line-soft: #1a1a1a;
+    
+    --ink: #f2f2f0;
+    --ink-soft: #b4b4b0;
+    --ink-muted: #7a7a76;
+    --ink-faint: #555551;
+    
+    --green: #27c93f;
+    --green-dim: rgba(39, 201, 63, 0.08);
+    --green-glow: rgba(39, 201, 63, 0.35);
+    
+    --amber: #ffbd2e;
+    --red: #ff5f56;
+    --blue: #5ea1ff;
+    
+    --transition-smooth: 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Reset and Base Styles */
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-size: 16px;
+    background-color: var(--bg);
+}
+
+body {
+    font-family: var(--sans);
+    color: var(--ink-soft);
+    background-color: var(--bg);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6, .mono-font {
+    font-family: var(--mono);
+    color: var(--ink);
+    font-weight: 700;
+    letter-spacing: -0.01em;
+}
+
+p {
+    font-family: var(--sans);
+    color: var(--ink-soft);
+}
+
+a {
+    color: var(--ink);
+    text-decoration: none;
+    transition: var(--transition-smooth);
+}
+
+/* Layout Containers */
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+    position: relative;
+}
+
+/* Sticky Header */
+header {
+    position: sticky;
+    top: 0;
+    background: rgba(10, 10, 10, 0.85);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--line);
+    z-index: 100;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 65px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-family: var(--mono);
+    font-weight: 800;
+    font-size: 1.15rem;
+    color: var(--ink);
+}
+
+.logo-dot {
+    width: 8px;
+    height: 8px;
+    background-color: var(--green);
+    border-radius: 50%;
+    box-shadow: 0 0 8px var(--green);
+}
+
+/* Header Action / Language Switcher Button (LaunchShots Style) */
+.lang-switcher-btn {
+    font-family: var(--mono);
+    font-size: 0.8rem;
+    font-weight: 700;
+    background: var(--green-dim);
+    color: var(--green);
+    border: 1px solid rgba(39, 201, 63, 0.2);
+    padding: 6px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: var(--transition-smooth);
+    user-select: none;
+}
+
+.lang-switcher-btn:hover {
+    background: rgba(39, 201, 63, 0.15);
+    border-color: var(--green);
+    box-shadow: 0 0 10px rgba(39, 201, 63, 0.15);
+}
+
+/* Hero Section */
+.hero {
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+/* Terminal Mockup Style */
+.term {
+    background: var(--bg-card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(39, 201, 63, 0.05);
+    overflow: hidden;
+    margin-bottom: 3.5rem;
+    width: 100%;
+}
+
+.term-bar {
+    background: var(--bg-card-2);
+    border-bottom: 1px solid var(--line-soft);
+    display: flex;
+    align-items: center;
+    padding: 12px 16px;
+    gap: 6px;
+}
+
+.td {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+.td-r { background: var(--red); }
+.td-y { background: var(--amber); }
+.td-g { background: var(--green); }
+
+.term-body {
+    padding: 24px;
+    font-family: var(--mono);
+    font-size: 0.85rem;
+    color: var(--ink-soft);
+    text-align: left;
+}
+
+.prompt {
+    color: var(--green);
+    margin-bottom: 0.5rem;
+    user-select: none;
+}
+
+.out {
+    color: var(--ink-soft);
+    margin-bottom: 1.5rem;
+}
+
+.out-stats {
+    color: var(--ink);
+    font-weight: 700;
+}
+
+/* Blinking Cursor */
+.cursor {
+    display: inline-block;
+    width: 8px;
+    height: 15px;
+    background-color: var(--green);
+    vertical-align: middle;
+    margin-left: 4px;
+    animation: blink 1s step-end infinite;
+}
+
+@keyframes blink {
+    from, to { background-color: transparent }
+    50% { background-color: var(--green) }
+}
+
+/* Main Hero Typography */
+.hero-title {
+    font-size: 2.25rem;
+    line-height: 1.25;
+    margin-bottom: 1.25rem;
+    font-weight: 800;
+    max-width: 800px;
+}
+
+.hero-subtitle {
+    font-size: 1.05rem;
+    color: var(--ink-soft);
+    max-width: 750px;
+    margin-bottom: 2.5rem;
+}
+
+/* Button UI Components */
+.cta-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+/* LaunchShots Green Primary Button */
+.btn-g {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    background: var(--green);
+    color: #0a0a0a;
+    font-family: var(--mono);
+    font-weight: 700;
+    font-size: 0.95rem;
+    padding: 12px 24px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 4px 14px rgba(39, 201, 63, 0.2);
+    transition: var(--transition-smooth);
+}
+
+.btn-g:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(39, 201, 63, 0.4);
+}
+
+.btn-g svg {
+    width: 18px;
+    height: 18px;
+    fill: currentColor;
+}
+
+/* Outline Secondary Button */
+.btn-o {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    background: transparent;
+    color: var(--ink-soft);
+    font-family: var(--mono);
+    font-weight: 700;
+    font-size: 0.95rem;
+    padding: 12px 24px;
+    border-radius: 8px;
+    border: 1px solid var(--line);
+    cursor: pointer;
+    transition: var(--transition-smooth);
+}
+
+.btn-o:hover {
+    border-color: var(--green);
+    color: var(--green);
+    background: var(--green-dim);
+}
+
+/* Hero Badge */
+.hero-badge-container {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-top: 1.5rem;
+}
+
+.download-meta {
+    font-family: var(--mono);
+    font-size: 0.75rem;
+    color: var(--ink-muted);
+}
+
+.download-safety {
+    font-family: var(--mono);
+    font-size: 0.75rem;
+    color: var(--green);
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+}
+
+/* Step Cards Section */
+.steps-section {
+    padding: 60px 0;
+    border-top: 1px solid var(--line-soft);
+    border-bottom: 1px solid var(--line-soft);
+}
+
+.steps-title {
+    font-size: 1.1rem;
+    color: var(--ink);
+    margin-bottom: 2.5rem;
+    text-align: left;
+}
+
+.steps-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+@media (max-width: 768px) {
+    .steps-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+}
+
+.step-card {
+    background: transparent;
+}
+
+.step-number {
+    font-family: var(--mono);
+    color: var(--green);
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+    font-weight: 700;
+}
+
+.step-card h3 {
+    font-size: 1.15rem;
+    margin-bottom: 0.75rem;
+}
+
+.step-card p {
+    font-size: 0.9rem;
+    color: var(--ink-soft);
+}
+
+/* Bento Grid Features Section */
+.features-section {
+    padding: 80px 0;
+}
+
+.features-title-box {
+    margin-bottom: 3.5rem;
+}
+
+.features-title-box h2 {
+    font-size: 1.75rem;
+    margin-bottom: 1rem;
+}
+
+.features-title-box p {
+    font-size: 1rem;
+    max-width: 700px;
+    color: var(--ink-soft);
+}
+
+/* Bento Layout */
+.bento-grid {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 1.5rem;
+}
+
+.bento-card {
+    background: var(--bg-card);
+    border: 1px solid var(--line-soft);
+    border-radius: 12px;
+    padding: 24px;
+    transition: var(--transition-smooth);
+    display: flex;
+    flex-direction: column;
+}
+
+.bento-card:hover {
+    transform: translateY(-3px);
+    border-color: rgba(39, 201, 63, 0.3);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* Grid Spans */
+.span-6 { grid-column: span 6; }
+.span-4 { grid-column: span 4; }
+.span-8 { grid-column: span 8; }
+.span-12 { grid-column: span 12; }
+
+@media (max-width: 1024px) {
+    .span-6, .span-4, .span-8 {
+        grid-column: span 6;
+    }
+}
+
+@media (max-width: 768px) {
+    .span-6, .span-4, .span-8, .span-12 {
+        grid-column: span 12;
+    }
+}
+
+.bento-card h3 {
+    font-size: 1.25rem;
+    margin-bottom: 1.25rem;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    border-bottom: 1px solid var(--line-soft);
+    padding-bottom: 0.75rem;
+}
+
+.bento-card h3 svg {
+    width: 20px;
+    height: 20px;
+    color: var(--green);
+}
+
+/* Feature Bullet List (Checkmark) */
+.feat-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    height: 100%;
+}
+
+.feat-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.6rem;
+    font-size: 0.9rem;
+}
+
+.feat-item-check {
+    color: var(--green);
+    font-family: var(--mono);
+    font-weight: 700;
+    user-select: none;
+}
+
+.feat-item-content strong {
+    color: var(--ink);
+    display: inline;
+}
+
+.feat-item-content span {
+    color: var(--ink-soft);
+    display: inline;
+}
+
+/* Framework Badges inside Bento Grid */
+.badges-container {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-top: 1rem;
+}
+
+.badge-item {
+    font-family: var(--mono);
+    font-size: 0.75rem;
+    background: var(--bg-card-2);
+    border: 1px solid var(--line);
+    padding: 6px 12px;
+    border-radius: 4px;
+    color: var(--ink-soft);
+}
+
+.badge-item strong {
+    color: var(--ink);
+}
+
+/* Footer Section */
+footer {
+    border-top: 1px solid var(--line);
+    padding: 40px 0;
+    background-color: var(--bg);
+}
+
+footer .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+footer p {
+    font-family: var(--mono);
+    font-size: 0.75rem;
+    color: var(--ink-muted);
+    text-align: center;
+}
+
+footer a {
+    font-family: var(--mono);
+    font-size: 0.75rem;
+    color: var(--ink-muted);
+}
+
+footer a:hover {
+    color: var(--green);
+}
